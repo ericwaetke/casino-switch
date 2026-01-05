@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0b7fb803e22a45eb87e24172337208aa",
+    "content-hash": "8d57bc2ad26bfe0df8fce36616cb2952",
     "packages": [
         {
             "name": "christian-riesen/base32",
@@ -417,6 +417,59 @@
                 }
             ],
             "time": "2020-12-28T12:54:39+00:00"
+        },
+        {
+            "name": "johannschopplich/kirby-headless",
+            "version": "5.0.3",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/johannschopplich/kirby-headless.git",
+                "reference": "d0d73023b271ff45321a90a5912664da064c4eb8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/johannschopplich/kirby-headless/zipball/d0d73023b271ff45321a90a5912664da064c4eb8",
+                "reference": "d0d73023b271ff45321a90a5912664da064c4eb8",
+                "shasum": ""
+            },
+            "require": {
+                "getkirby/composer-installer": "^1.2"
+            },
+            "require-dev": {
+                "getkirby/cms": "5.0.0-rc.2"
+            },
+            "type": "kirby-plugin",
+            "extra": {
+                "kirby-cms-path": false
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Johann Schopplich",
+                    "email": "hello@johannschopplich.com",
+                    "homepage": "https://johannschopplich.com"
+                }
+            ],
+            "description": "Kirby CMS plugin to enable headless mode",
+            "homepage": "https://kirby.tools/docs/headless",
+            "keywords": [
+                "headless",
+                "kirby"
+            ],
+            "support": {
+                "issues": "https://github.com/johannschopplich/kirby-headless/issues",
+                "source": "https://github.com/johannschopplich/kirby-headless/tree/v5.0.3"
+            },
+            "funding": [
+                {
+                    "url": "https://paypal.me/jschopplich",
+                    "type": "custom"
+                }
+            ],
+            "time": "2025-06-02T08:52:41+00:00"
         },
         {
             "name": "laminas/laminas-escaper",

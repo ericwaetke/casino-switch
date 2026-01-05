@@ -1,5 +1,14 @@
 title: Site
 
 sections:
+  content:
+    type: fields
+    fields:
+      open:
+        label: Hat das Casino offen?
+        type: toggle
+        text:
+          - "Nein"
+          - "Ja"
   pages:
     type: pages

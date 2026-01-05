@@ -12,6 +12,7 @@ return [
 
     // Enable the API
     'api' => [
+        'basicAuth' => true,
         'allowInsecure' => true // Set to false in production
-    ]
+    ],
 ];
